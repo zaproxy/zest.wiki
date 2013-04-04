@@ -16,7 +16,7 @@ will set the token value to the string between the first occurrences of the pref
 If either the prefix or postfix are not found in the response then the runtime should report an error.
 
 <H2>JSON</H2>
-An example basic response:
+An basic example:
 <pre>
 {
   "tokenName": "userid",
