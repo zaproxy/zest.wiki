@@ -11,7 +11,7 @@ which can is used later in the script.<br>
 <tr> <td>elementType</td> <td>String</td> <td>Always ZestActionFail</td> </tr>
 </table>
 
-When a Zet Token Action is encountered the Zest <a href="runtime">runtime</a> 
+When a Zest Token Action is encountered the Zest <a href="runtime">runtime</a> 
 will set the token value to the string between the first occurrences of the prefix and postfix.<br>
 If either the prefix or postfix are not found in the response then the runtime should report an error.
 
