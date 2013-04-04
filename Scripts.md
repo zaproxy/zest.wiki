@@ -39,3 +39,7 @@ An example blank script:
   "elementType": "ZestScript"
 }
 </pre>
+<H2>See also</H2>
+<ul>
+<li><a href="core">Zest Core</a></td><td> for details about Zest</li>
+</ul>
