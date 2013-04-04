@@ -1,4 +1,4 @@
-This <a href="conditional.html">conditional</a> tests whether the specified regex is present.<br>
+This <a href="conditionals">conditional</a> tests whether the specified regex is present.<br>
 
 <H2>Attributes</H2>
 <table>
