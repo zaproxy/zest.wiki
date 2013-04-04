@@ -12,9 +12,8 @@ The data included in responses does not have to be complete, so strings in the o
 <tr> <td>elementType</td> <td>String</td> <td>Always ZestResponse</td> </tr>
 </table>
 
-
 <H2>JSON</H2>
-An example basic response:
+An basic example:
 <pre>
 {
   "headers": "HTTP/1.1 200 OK\r\nDate: Wed, 03 Apr 2013 10:41:18 GMT\r\nConnection: Keep-Alive\r\nContent-Type: text/html\r\n\r\n",
