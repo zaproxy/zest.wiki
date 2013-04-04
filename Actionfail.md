@@ -11,7 +11,7 @@ It is typically a child of a <a href="conditionals">conditional</a> statement an
 
 
 <H2>JSON</H2>
-An example basic response:
+An basic example:
 <pre>
 {
   "message": "There is an XSS vulnerability in the 'search' parameter",
