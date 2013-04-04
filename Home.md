@@ -13,7 +13,7 @@ Version 1 of Zest:
 Zest scripts are written in JSON, but the expectation is that scripts will be written using graphical interfaces.
 <p>
 
-For more details about Zest start here: <a href="core">Zest Core</a>.
+For more details about Zest start here: <a href="wiki/core">Zest Core</a>.
 
 The first version of Zest is intentionally very basic. Future versions of Zest are planned which will significantly increase the scope of the language.
 <p>
