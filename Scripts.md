@@ -9,9 +9,9 @@ Zest Scripts are top level containers for all of the other elements.<br>
 <tr> <td>title</td> <td>String</td> <td>A summary of what the script is intended to do</td> </tr>
 <tr> <td>description</td> <td>String</td> <td>A longer description which can give more details about the script</td> </tr>
 <tr> <td>prefix</td> <td>String</td> <td>If specified this must be a URL prefix that is common to all of the requests</td> </tr>
-<tr> <td>tokens</td> <td>Object</td> <td>Details of the <a href="tokens.html">Tokens</a> used in the script</td> </tr>
-<tr> <td>statements</td> <td>Array</td> <td>The <a href="statements.html">Statements</a> included in the script</td> </tr>
-<tr> <td>authentication</td> <td>Array</td> <td>The <a href="authentication.html">Authentication</a> used by the script</td> </tr>
+<tr> <td>tokens</td> <td>Object</td> <td>Details of the <a href="tokens">Tokens</a> used in the script</td> </tr>
+<tr> <td>statements</td> <td>Array</td> <td>The <a href="statements">Statements</a> included in the script</td> </tr>
+<tr> <td>authentication</td> <td>Array</td> <td>The <a href="authentication">Authentication</a> used by the script</td> </tr>
 <tr> <td>index</td> <td>Integer</td> <td>Always 0</td> </tr>
 <tr> <td>elementType</td> <td>String</td> <td>Always ZestScript</td> </tr>
 </table>
