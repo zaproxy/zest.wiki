@@ -15,7 +15,7 @@ Requests are instructions to interact with web applications.<br>
 </table>
 
 <H2>JSON</H2>
-An example basic request:
+An basic example:
 <pre>
 {
   "url": "http://www.example.com/test?aaa=bbb&ccc=ddd",
