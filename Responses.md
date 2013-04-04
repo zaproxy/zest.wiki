@@ -1,4 +1,4 @@
-Responses are optionally included in Zest scripts to give an example of the data expected to be returned as a result of a <a href="requests">resquest</a>.<br>
+Responses are optionally included in Zest scripts to give an example of the data expected to be returned as a result of a <a href="requests">request</a>.<br>
 They are not used by the Zest runtime but may be displayed or otherwise used by the tools that include Zest.<br>
 The data included in responses does not have to be complete, so strings in the original response can be removed or redacted if required.
 
