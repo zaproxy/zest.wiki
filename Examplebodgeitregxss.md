@@ -12,7 +12,8 @@ In the ZAP Add-on the script is shown like this:
 ![BodegIt Register XSS script](https://raw.github.com/mozilla/zest/master/examples/images/Zest-BodgeIt-Register-XSS-script.jpg)
 ## Running the script
 
-You can run the script using the ZAP Add-on: http://code.google.com/p/zap-extensions/wiki/AddOn_Zest
+You can run the script using the ZAP Add-on: http://code.google.com/p/zap-extensions/wiki/AddOn_Zest which will display the result like:
+![BodgeIt Register XSS result](https://raw.github.com/mozilla/zest/master/examples/images/Zest-BodgeIt-Register-XSS-result.jpg)
 
 You can also run it from the command line just using the Zest java library.
 Assuming you have downloaded the full Zest project and are in the 'dist' directory then you can run the script like:
