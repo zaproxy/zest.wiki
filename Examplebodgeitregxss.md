@@ -64,3 +64,8 @@ If the string is not found then the script performs a scan on the last request m
 This scan action will not work if run just using the Zest Java library as this does not support the Scan action. It will however work if run via the ZAP Add-on.
 
 This action is not strictly necessary but is included both as an example and a sanity check that the developer has not introduced another XSS vulnerability when they fix the one demonstrated.
+<H2>See also</H2>
+<ul>
+<li><a href="examples">Example</a> for more examples</li>
+<li><a href="home">Home</a> for an overview of Zest</li>
+</ul>
