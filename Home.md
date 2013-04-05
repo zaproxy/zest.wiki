@@ -14,7 +14,7 @@ Zest scripts are written in JSON, but the expectation is that scripts will be wr
 <p>
 While Zest can have many uses we have focused on one particular use case for the first version: <a href="wiki/usecase1">reproducing security vulnerabilities</a><br>
 For some examples of Zest scripts see: <a href="wiki/examples">Zest Examples</a><br>
-For details of the Zest Java reference implementation see: <a href="javaref.html">Java Reference Implementation</a><br>
+For details of the Zest Java reference implementation see: <a href="wiki/javaref">Java Reference Implementation</a><br>
 For more technical details about Zest see: <a href="wiki/core">Zest Core</a>.
 
 The first version of Zest is intentionally very basic. Future versions of Zest are planned which will significantly increase the scope of the language.
