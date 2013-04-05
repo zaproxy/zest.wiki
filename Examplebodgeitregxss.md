@@ -1,4 +1,4 @@
-# Example BodgeIt Registration XSS
+## Example BodgeIt Registration XSS
 
 This is a walkthrough of the example Zest script which demonstrated the XSS in the BodgeIt Store Registration page.
 
@@ -6,6 +6,7 @@ In order to try the script out you will need to have the BodgeIt Store running l
 See http://code.google.com/p/bodgeit/ for more details.
 
 The full script is here: https://github.com/mozilla/zest/blob/master/examples/BodgeIt_Register_XSS.zst
+
 In the ZAP Add-on the script is shown like this:
 
 ![BodegIt Register XSS script](https://raw.github.com/mozilla/zest/master/examples/images/Zest-BodgeIt-Register-XSS-script.jpg)
@@ -61,4 +62,5 @@ If the string is found then the script fails with an appropriate message.
 
 If the string is not found then the script performs a scan on the last request made.
 This scan action will not work if run just using the Zest Java library as this does not support the Scan action. It will however work if run via the ZAP Add-on.
+
 This action is not strictly necessary but is included both as an example and a sanity check that the developer has not introduced another XSS vulnerability when they fix the one demonstrated.
