@@ -19,6 +19,10 @@ For more technical details about Zest see: <a href="wiki/core">Zest Core</a>.
 
 The first version of Zest is intentionally very basic. Future versions of Zest are planned which will significantly increase the scope of the language.
 <p>
-All constructive feedback is very welcome.
+The java reference implementation for the first phase is complete .. but right now the documentation is rather sparse - thats work in progress ;)
+<p>
+There is, however, an OWASP ZAP add-on which provides a UI for creating and running Zest scripts: http://code.google.com/p/zap-extensions/wiki/AddOn_Zest
 <p>
 Anyone can contribute to the onward development of Zest, and teams or individuals who develop security tools are especially welcome to join and help shape Zest's future.
+<p>
+And all constructive feedback is very welcome.
