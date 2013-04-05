@@ -1,8 +1,8 @@
 ## Example BodgeIt Registration XSS
 
-This is a walkthrough of the example Zest script which demonstrated the XSS in the BodgeIt Store Registration page.
+This is a walkthrough of an example Zest script which demonstrates a vulnerability in the BodgeIt Store - a deliberately vulnerable web application.
 
-In order to try the script out you will need to have the BodgeIt Store running locally.
+In order to try the script out you will need to have the BodgeIt Store running locally.<br>
 See http://code.google.com/p/bodgeit/ for more details.
 
 The full script is here: https://github.com/mozilla/zest/blob/master/examples/BodgeIt_Register_XSS.zst
