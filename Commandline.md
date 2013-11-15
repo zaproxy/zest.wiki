@@ -4,8 +4,8 @@ The options supported are reported when you run the Zest shell script:
 <pre>
 ./zest.sh
 Using Java version: 1.7.0_09
-Usage: -script <file> [-summary | -list] [-prefix <http://prefix>] [-token <name>=<value>]...
-    [-http-auth-site <site> -http-auth-realm <realm> -http-auth-user <user> -http-auth-password <password>]
+Usage: -script &lt;file&gt;[-summary | -list] [-prefix &lt;http://prefix&gt;] [-token &lt;name&gt;=\&lt;value&gt;]...
+    [-http-auth-site &lt;site&gt; -http-auth-realm &lt;realm&gt; -http-auth-user &lt;user&gt; -http-auth-password &lt;password&gt;]
     For more information about Zest visit https://developer.mozilla.org/en-US/docs/Zest
 </pre>
 
