@@ -3,7 +3,7 @@
 This is a walkthrough of an example Zest script which demonstrates a vulnerability in the BodgeIt Store - a deliberately vulnerable web application.
 
 In order to try the script out you will need to have the BodgeIt Store running locally.<br>
-See http://code.google.com/p/bodgeit/ for more details.
+See https://github.com/psiinon/bodgeit/ for more details.
 
 The full script is here: https://github.com/mozilla/zest/blob/master/examples/BodgeIt_Register_XSS.zst
 
@@ -12,7 +12,7 @@ In the ZAP Add-on the script is shown like this:
 ![BodegIt Register XSS script](https://raw.github.com/mozilla/zest/master/examples/images/Zest-BodgeIt-Register-XSS-script.jpg)
 ## Running the script
 
-You can run the script using the ZAP Add-on: http://code.google.com/p/zap-extensions/wiki/AddOn_Zest which will display the result like:
+You can run the script using the ZAP Add-on: https://github.com/zaproxy/zap-core-help/wiki/HelpAddonsZestZest which will display the result like:
 ![BodgeIt Register XSS result](https://raw.github.com/mozilla/zest/master/examples/images/Zest-BodgeIt-Register-XSS-result.jpg)
 
 You can also run it from the command line just using the Zest java library.

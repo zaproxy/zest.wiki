@@ -21,7 +21,7 @@ The first version of Zest is intentionally very basic. Future versions of Zest a
 <p>
 The java reference implementation for the first phase is complete .. but right now the documentation is rather sparse - thats work in progress ;)
 <p>
-There is, however, an OWASP ZAP add-on which provides a UI for creating and running Zest scripts: http://code.google.com/p/zap-extensions/wiki/AddOn_Zest
+There is, however, an OWASP ZAP add-on which provides a UI for creating and running Zest scripts: https://github.com/zaproxy/zap-core-help/wiki/HelpAddonsZestZest
 <p>
 Anyone can contribute to the onward development of Zest, and teams or individuals who develop security tools are especially welcome to join and help shape Zest's future.
 <p>
