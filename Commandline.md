@@ -1,12 +1,13 @@
 The Zest Java Reference library can run scripts from the command line.
-<p>
+
+After [building](https://github.com/zaproxy/zest#building) unpack the standalone command line application (e.g. `zest-0.16.0.zip`) and `cd` into the extracted directory.
+
 The options supported are reported when you run the Zest shell script:
 <pre>
-./zest.sh
-Using Java version: 1.7.0_09
+./bin/zest
 Usage: -script &lt;file&gt;[-summary | -list] [-prefix &lt;http://prefix&gt;] [-token &lt;name&gt;=\&lt;value&gt;]...
     [-http-auth-site &lt;site&gt; -http-auth-realm &lt;realm&gt; -http-auth-user &lt;user&gt; -http-auth-password &lt;password&gt;]
-    For more information about Zest visit https://developer.mozilla.org/en-US/docs/Zest
+    For more information about Zest visit https://github.com/zaproxy/zest/
 </pre>
 
 <H2>Parameters</H2>
