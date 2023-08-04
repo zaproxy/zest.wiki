@@ -23,7 +23,7 @@ An example blank script:
 {
   "about": "This is a Zest script. For more details about Zest visit https://developer.mozilla.org/en-US/docs/Zest",
   "zestVersion": 1,
-  "generatedBy": "OWASP ZAP Dev Build",
+  "generatedBy": "ZAP Dev Build",
   "title": "An empty script",
   "description": "An example empty script",
   "prefix": "",

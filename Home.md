@@ -7,7 +7,7 @@ Version 1 of Zest:
 <ul>
     <li>Is aimed at creating scripts for reproducing basic security vulnerabilities</li>
     <li>Includes a Java reference implementation</li>
-    <li>Has been included in a proof-of-concept OWASP ZAP add-on</li>
+    <li>Has been included in a proof-of-concept ZAP add-on</li>
 </ul>
 
 Zest scripts are written in JSON, but the expectation is that scripts will be written using graphical interfaces.
@@ -21,7 +21,7 @@ The first version of Zest is intentionally very basic. Future versions of Zest a
 <p>
 The java reference implementation for the first phase is complete .. but right now the documentation is rather sparse - thats work in progress ;)
 <p>
-There is, however, an <a href="https://github.com/zaproxy/zap-core-help/wiki/HelpAddonsZestZest">OWASP ZAP add-on</a> which provides a UI for creating and running Zest scripts.
+There is, however, an <a href="https://www.zaproxy.org/docs/desktop/addons/zest/">ZAP add-on</a> which provides a UI for creating and running Zest scripts.
 <p>
 Anyone can contribute to the onward development of Zest, and teams or individuals who develop security tools are especially welcome to join and help shape Zest's future.
 <p>
